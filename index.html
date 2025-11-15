@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>La Bonne Part 2026</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="app">
+    <!-- Conteneur pour les notifications (toasts) -->
+    <div id="toast-container"></div>
+
+    <!-- Bandeau / Hero -->
+    <header class="app-header">
+        <div class="hero-overlay">
+            <div class="hero-top">
+                <span class="brand-pill">La Bonne Part 2026</span>
+                <span class="day-pill" id="hero-day-pill">365 jours auprès de Jésus</span>
+            </div>
+            <div class="hero-main">
+                <h1>Marcher chaque jour dans la lumière</h1>
+                <p class="subtitle">
+                    Une méditation quotidienne, de janvier à décembre, pour nourrir ta foi et ta joie.
+                </p>
+                <p class="hero-verse">
+                    « Quand on tourne vers lui nos regards, on est rayonnant de joie. » — Psaume 34:6
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <!-- MENU LATÉRAL -->
+        <aside class="sidebar glass-panel">
+            <section class="panel-section">
+                <h2>Navigation par mois</h2>
+                <nav id="month-menu" class="month-menu">
+                    <!-- Boutons mois générés en JS -->
+                </nav>
+                <ul id="month-days" class="day-list">
+                    <!-- Jours du mois sélectionné -->
+                </ul>
+            </section>
+
+            <section class="panel-section">
+                <h2>Rechercher une méditation</h2>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Mot-clé (verset, thème, auteur)…">
+                    <button id="btn-search">OK</button>
+                </div>
+                <ul id="search-results" class="search-results">
+                    <!-- Résultats de recherche -->
+                </ul>
+            </section>
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <section class="content">
+            <section class="glass-panel">
+                <div class="date-controls">
+                    <button id="btn-prev">&laquo; Jour précédent</button>
+                    <button id="btn-today">Méditation du jour</button>
+                    <button id="btn-next">Jour suivant &raquo;</button>
+                </div>
+
+                <div class="date-picker-container">
+                    <label for="date-picker">Aller à une date :</label>
+                    <input type="date" id="date-picker" min="2026-01-01" max="2026-12-31">
+                </div>
+
+                <article id="publication" class="publication">
+                    <h2 id="pub-title"></h2>
+                    <p id="pub-date" class="pub-date"></p>
+                    <p id="pub-body" class="pub-body"></p>
+                </article>
+            </section>
+
+            <section class="glass-panel about-panel">
+                <h2>À propos de ce parcours</h2>
+                <p>
+                    Ce site t’accompagne chaque jour de l’année 2026 avec une méditation issue de
+                    « La Bonne Part ». L’objectif : t’aider à rester aux pieds du Maître,
+                    dans la paix, la joie et la communion avec Dieu.
+                </p>
+                <p style="margin-top:0.6rem;">
+                    Utilise le menu à gauche pour naviguer par mois, le calendrier pour choisir une date,
+                    ou la recherche pour retrouver un thème précis.
+                </p>
+                <p style="margin-top:0.6rem;">
+                    Tu peux aussi activer les notifications pour être averti lorsque de nouveaux contenus
+                    sont ajoutés ou mis à jour.
+                </p>
+                <button id="btn-enable-notif" class="notif-btn">
+                    Activer les notifications navigateur
+                </button>
+            </section>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2026 - La Bonne Part • 365 jours de vérité - Pasteur Ismael Y</p>
+    </footer>
+</div>
+
+<script src="app/app.js"></script>
+
+</body>
+</html>
